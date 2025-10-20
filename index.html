@@ -469,9 +469,9 @@
         #letterScene .letters img{ width: 100%; }
         #letterScene .wrapperLetterForm{ position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1000; background: rgba(0,0,0,0.7); display: none; }
         #letterScene .boxLetter{ width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; }
-        #letterScene .boxLetter .formLetter{ position: relative; width: 600px; height: 380px; background-color: #FFEBEB; border-radius: 20px; z-index: 100; padding: 20px 15px; box-shadow: rgba(0,0,0,0.24) 0px 3px 8px; }
+        #letterScene .boxLetter .formLetter{ position: relative; width: 600px; height: 480px; background-color: #FFEBEB; border-radius: 20px; z-index: 100; padding: 20px 15px; box-shadow: rgba(0,0,0,0.24) 0px 3px 8px; }
         #letterScene .formLetter .wrapperLetter{ position: relative; width: 100%; height: 100%; border: 2px dashed #FF6666; border-radius: inherit; display: flex; }
-        #letterScene .boxLetter .before{ position: absolute; width: 600px; height: 380px; background: #fff; transform: rotate(-15deg); border-radius: 20px; z-index: 10; }
+        #letterScene .boxLetter .before{ position: absolute; width: 600px; height: 480px; background: #fff; transform: rotate(-15deg); border-radius: 20px; z-index: 10; }
         #letterScene .formLetter .heartLetter{ position: absolute; width: 30px; height: 30px; border-radius: 50%; background: #FFEBEB; display: flex; justify-content: center; align-items: center; z-index: 10; }
         #letterScene .heartLetter .heartLetterItem{ position: relative; width: 10px; height: 10px; transform: rotate(45deg); background: #FF6666; }
         #letterScene .heartLetter:first-child{ right: 5px; top: 10px; }
@@ -660,15 +660,21 @@
       // --------- Dữ liệu mock thay thế API ---------
       // Biến toàn cục để typing sử dụng dữ liệu mock
       window.textLetterH2 = 'Chúc mừng Ngày Phụ nữ Việt Nam!';
-      window.textLetterP = `Gửi đến toàn thể chị em LN Tech những lời chúc tốt đẹp nhất! Chúc mọi người luôn xinh đẹp, tự tin, rạng rỡ và thật hạnh phúc – không chỉ hôm nay mà là mỗi ngày. 💐
-      Cảm ơn các chị em đã luôn mang đến năng lượng tích cực. Chúc cho LN Tech của chúng ta ngày càng mạnh mẽ, đoàn kết và bứt phá hơn nữa, với những bóng hồng vừa tài năng vừa đáng yêu luôn đồng hành! 💪💖`;
+      window.textLetterP = `20/10 đến rồi, chúc các bạn nữ của Đạt luôn xinh đẹp, vui vẻ và được yêu thương thật nhiều.
+Mong mọi người lúc nào cũng giữ được nụ cười tươi, tinh thần lạc quan và luôn có người ở bên quan tâm, trân trọng. 💖
+
+Cảm ơn vì đã luôn đồng hành, chia sẻ và mang lại những khoảnh khắc vui vẻ trong cuộc sống này.
+Chúc các cô gái của tôi có một ngày 20/10 thật vui, thật đáng nhớ, và nhớ là phải yêu bản thân nhiều hơn một chút nhé! 🌷`;
       window.captionImage = 'Món quà đặc biệt dành tặng những người phụ nữ tuyệt vời nhất! 🌹';
       
       // Dữ liệu mock
       const mockData = {
-        titleLetter: 'Chúc mừng Ngày Phụ nữ Việt Nam!',
-        contentLetter: `Gửi đến toàn thể chị em LN Tech những lời chúc tốt đẹp nhất! Chúc mọi người luôn xinh đẹp, tự tin, rạng rỡ và thật hạnh phúc – không chỉ hôm nay mà là mỗi ngày. 💐
-        Cảm ơn các chị em đã luôn mang đến năng lượng tích cực. Chúc cho LN Tech của chúng ta ngày càng mạnh mẽ, đoàn kết và bứt phá hơn nữa, với những bóng hồng vừa tài năng vừa đáng yêu luôn đồng hành! 💪💖`,
+        titleLetter: '🌸Chúc mừng Ngày Phụ nữ Việt Nam!🌸',
+        contentLetter: `20/10 đến rồi, chúc các bạn nữ của Đạt luôn xinh đẹp, vui vẻ và được yêu thương thật nhiều.
+Mong mọi người lúc nào cũng giữ được nụ cười tươi, tinh thần lạc quan và luôn có người ở bên quan tâm, trân trọng. 💖
+
+Cảm ơn vì đã luôn đồng hành, chia sẻ và mang lại những khoảnh khắc vui vẻ trong cuộc sống này.
+Chúc các cô gái của tôi có một ngày 20/10 thật vui, thật đáng nhớ, và nhớ là phải yêu bản thân nhiều hơn một chút nhé! 🌷`,
         signatureLetter: 'Với tất cả tình yêu thương ❤️',
         music: './mucsic/music.mp3',
         image: './flower.png',
